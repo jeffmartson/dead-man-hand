@@ -1,4 +1,4 @@
-FROM golang:1.23-alpine
+FROM golang:1.26rc3-alpine
 ENV SRC=/go/src/app
 
 WORKDIR $SRC
